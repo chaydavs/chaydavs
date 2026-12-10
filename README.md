@@ -9,6 +9,7 @@
 - 📏 **Metrics** — measurement frameworks for Shopify Analytics
 - 🧪 **Experiments** — SQL · Python · stats that end in a decision
 - 🤖 **ML / NLP** — retrieval, embeddings, evaluation
+- ♠️ **Poker** — avid player · EV thinking, pricing risk, decisions under uncertainty
 
 ## 🚀 Building
 
